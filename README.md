@@ -1,10 +1,10 @@
 # Pixel Museum
 
-Pixel Museum is a Godot 2D museum game prototype where players create pixel artwork, publish it, and place it in their museum.
+Pixel Museum is a Godot 2D museum game prototype where players create pixel artwork, publish it, place it in their own museum, and browse other public museums.
 
 ## Current status
 
-Milestone 0.5 is a local creative prototype. It includes a base side-view museum, platformer movement, artwork creation, artwork placement, artwork inspection, and local persistence. Online connection services, accounts, multiplayer presence, marketplace transactions, likes, and follows are deferred.
+Milestone 0.5 includes a player-owned side-view museum, local museum-directory search, read-only visits to public museums, platformer movement, artwork creation, artwork placement, artwork inspection, and local persistence. Cross-device connection services, accounts, synchronized multiplayer presence, marketplace transactions, likes, and follows remain deferred.
 
 ## Requirements
 
@@ -59,6 +59,8 @@ The exact executable name may be `godot4` on some systems.
 - **Gallery picker sorting:** sort by alphabetical title or latest publication.
 - **Gallery picker filtering:** filter by artwork canvas size; tag filtering is planned for a later milestone.
 - **Construction saving:** a dedicated Save control will be added when construction mode is implemented; it is not available in the current museum view.
+- **Find Museums:** search the public directory and enter another player’s museum in read-only visitor mode.
+- **Your Museum:** return from a visit to your own museum; editing and construction controls are hidden while visiting.
 
 ## Local persistence
 
