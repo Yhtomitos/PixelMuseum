@@ -1,5 +1,4 @@
 extends Node
-class_name NetworkService
 
 signal connection_state_changed(state: String, detail: String)
 signal server_message(message: Dictionary)
