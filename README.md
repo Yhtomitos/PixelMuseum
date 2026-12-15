@@ -68,11 +68,17 @@ The prototype saves museum state and artwork data to the Godot `user://` directo
 
 The persistence boundary is implemented in [app_state.gd](scripts/app_state.gd), and the main museum flow is implemented in [museum_app.gd](scripts/museum_app.gd).
 
+## Online connection slice
+
+The project now includes a disabled-by-default [network_service.gd](scripts/network_service.gd) autoload. It provides a browser-compatible WebSocket connection lifecycle and JSON command transport without changing the local museum fallback.
+
+The expected prototype server endpoint is `ws://127.0.0.1:9000`. A future server should accept JSON command packets such as `join_museum`, `search_museums`, `enter_museum`, `publish_artwork`, and `place_artwork`, then return JSON snapshots/events. Authentication, server persistence, and cross-device museum synchronization remain future work.
+
 ## Development notes
 
 - Development is taking place on the `milestone-0.5` branch rather than `main`.
 - The current project uses GDScript.
-- Connection services are intentionally isolated for a later milestone.
+- The connection service is isolated and remains offline until a compatible server endpoint is configured.
 - Update this README whenever the run workflow, controls, requirements, export process, or validation status changes.
 
 ## Plan
